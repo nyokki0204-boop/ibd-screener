@@ -1,14 +1,14 @@
 {
-  "checked_at_utc": "2026-11-24T16:49:56.999017+00:00",
+  "checked_at_utc": "2026-11-25T16:33:20.413069+00:00",
   "ok": true,
-  "market_date": "2026-11-23",
+  "market_date": "2026-11-24",
   "universe": 5029,
-  "expected_date": "2026-11-23",
-  "fetched": 4820,
-  "evaluated": 4820,
-  "stale": 16,
-  "coverage": 0.9584,
-  "matched": 135,
+  "expected_date": "2026-11-24",
+  "fetched": 4821,
+  "evaluated": 4821,
+  "stale": 15,
+  "coverage": 0.9586,
+  "matched": 53,
   "unchanged": false,
   "errors": {
     "履歴不足": 193
