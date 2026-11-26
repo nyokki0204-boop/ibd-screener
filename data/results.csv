@@ -1,54 +1,17 @@
 ﻿ticker,sector,industry,前日比%,株価,平均出来高,売買代金M$,RelVol,RS,52W安値比%
-ERAS,Healthcare,Biotechnology,14.0,15.83,5576164,168.7,1.91,99,463.3
-ETON,Healthcare,Drug Manufacturers - Specialty & Generic,6.0,67.47,588450,51.0,1.28,99,372.8
-ABSI,Healthcare,Biotechnology,8.1,9.17,4483492,58.5,1.42,98,309.4
-IPSC,Healthcare,Biotechnology,15.2,1.52,871866,1.9,1.41,98,203.4
-KYMR,Healthcare,Biotechnology,15.7,173.92,1061402,1133.8,6.14,98,173.1
-ORKA,Healthcare,Biotechnology,6.1,104.63,1031376,196.1,1.82,98,314.7
-OABI,Healthcare,Biotechnology,7.3,5.16,1401210,8.9,1.23,98,282.2
-SYRE,Healthcare,Biotechnology,8.1,103.13,1255306,186.6,1.44,98,287.1
-REPL,Healthcare,Biotechnology,6.1,22.24,2565854,59.5,1.04,97,1382.7
-ELVN,Healthcare,Biotechnology,6.1,51.26,1474926,83.2,1.1,97,246.7
-DNTH,Healthcare,Biotechnology,10.4,101.14,928424,99.2,1.06,97,182.2
-TGTX,Healthcare,Biotechnology,9.6,70.13,1919108,264.5,1.97,97,162.1
-XNCR,Healthcare,Biotechnology,8.6,38.18,1600640,79.1,1.29,97,268.0
-RVMD,Healthcare,Biotechnology,7.7,181.17,2462120,789.8,1.77,97,148.2
-RLAY,Healthcare,Biotechnology,5.2,18.12,2870908,60.2,1.16,97,158.5
-ALEC,Healthcare,Biotechnology,11.1,2.71,3872460,12.1,1.15,97,148.6
-ANRO,Healthcare,Biotechnology,10.4,29.32,652610,20.7,1.08,97,134.4
-AMLX,Healthcare,Drug Manufacturers - Specialty & Generic,6.9,29.58,1415668,56.5,1.35,96,173.1
-ROIV,Healthcare,Biotechnology,6.8,42.34,7573604,466.9,1.46,96,112.1
-GMAB,Healthcare,Biotechnology,6.4,56.57,4890818,312.9,1.13,95,139.5
-ANF,Consumer Cyclical,Apparel Retail,19.7,168.1,1161998,790.0,4.04,95,141.2
-IMMX,Healthcare,Biotechnology,7.8,7.89,1436018,11.3,1.0,95,108.7
-GRDN,Healthcare,Medical Care Facilities,6.5,50.62,553866,71.7,2.56,94,92.2
-CMPS,Healthcare,Medical Care Facilities,5.0,8.97,3268384,51.4,1.75,94,83.8
-ALKS,Healthcare,Drug Manufacturers - Specialty & Generic,7.9,49.92,2044470,158.3,1.55,94,84.9
-PLX,Healthcare,Biotechnology,7.8,3.17,950156,6.7,2.22,94,92.1
-POWW,Industrials,Aerospace & Defense,10.3,2.88,645206,6.4,3.44,92,80.0
-MGNX,Healthcare,Biotechnology,6.0,2.29,843624,5.2,2.67,91,73.5
-MIRM,Healthcare,Biotechnology,11.2,109.71,757814,103.4,1.24,90,73.5
-VIR,Healthcare,Biotechnology,6.0,9.57,2553506,31.0,1.27,89,75.6
-DLTR,Consumer Defensive,Discount Stores,11.2,154.65,2340632,989.2,2.73,88,80.1
-SLDB,Healthcare,Biotechnology,10.0,7.26,1453618,18.5,1.76,86,49.4
-TRVI,Healthcare,Biotechnology,12.2,15.34,2160296,49.0,1.48,84,56.2
-EQ,Healthcare,Biotechnology,7.9,1.23,585144,1.4,1.95,83,51.9
-TEX,Industrials,Farm & Heavy Construction Machinery,7.3,58.49,1560798,283.3,3.1,80,32.2
-ARCT,Healthcare,Biotechnology,5.6,8.79,723980,9.2,1.44,80,59.8
-LXRX,Healthcare,Biotechnology,7.2,1.79,2652918,6.2,1.31,79,62.7
-IBB,その他,,5.2,219.49,1839524,779.7,1.93,79,37.5
-ELDN,Healthcare,Biotechnology,6.1,2.08,913082,4.0,2.11,77,44.4
-CCCC,Healthcare,Biotechnology,15.7,3.1,2734958,19.1,2.25,77,83.4
-PTLO,Consumer Cyclical,Restaurants,6.1,6.22,2127102,13.6,1.02,75,89.1
-BBIO,Healthcare,Biotechnology,8.5,85.87,2904540,439.8,1.76,75,37.4
-MGTX,Healthcare,Biotechnology,6.0,9.06,879234,9.1,1.14,73,36.9
-BMRN,Healthcare,Biotechnology,6.0,66.36,2540656,439.3,2.61,72,34.7
-CRVS,Healthcare,Biotechnology,6.2,10.34,1118018,14.9,1.29,71,61.8
-KSS,Consumer Cyclical,Department Stores,19.5,25.33,4120108,292.2,2.8,71,125.8
-M,Consumer Cyclical,Department Stores,6.3,24.48,6126272,163.5,1.09,70,49.1
-VRDN,Healthcare,Biotechnology,11.9,35.7,2452244,127.2,1.45,68,170.9
-DNLI,Healthcare,Biotechnology,7.3,21.3,1823158,39.2,1.01,65,38.9
-STOK,Healthcare,Biotechnology,16.7,32.84,1104972,53.2,1.47,64,48.9
-RYTM,Healthcare,Biotechnology,6.4,119.13,1288300,230.7,1.5,63,59.9
-FDMT,Healthcare,Biotechnology,6.6,11.43,1021028,29.1,2.49,60,64.2
-HPK,Energy,Oil & Gas E&P,5.0,6.88,694354,6.2,1.29,60,78.7
+OPTX,Technology,Electronic Components,15.7,7.12,609070,6.0,1.39,99,447.7
+BNAI,Technology,Software - Infrastructure,22.6,8.15,1338528,180.6,16.55,97,590.7
+ANF,Consumer Cyclical,Apparel Retail,5.3,176.96,1226098,385.2,1.78,95,154.0
+MBX,Healthcare,Biotechnology,5.0,58.42,590826,43.4,1.26,94,123.5
+GOLD,Financial Services,Capital Markets,5.1,38.85,673766,36.2,1.38,89,52.5
+HPQ,Technology,Computer Hardware,11.5,31.15,13671604,1217.0,2.86,85,84.2
+HYMC,Basic Materials,Gold,6.6,13.72,2413330,55.5,1.68,81,35.8
+CNH,Industrials,Farm & Heavy Construction Machinery,8.0,11.88,15634244,293.5,1.58,79,31.5
+SMTC,Technology,Semiconductors,7.5,92.93,3605036,397.8,1.19,78,39.2
+ASTL,Basic Materials,Steel,9.8,4.86,1086876,8.8,1.66,77,44.6
+CCCC,Healthcare,Biotechnology,5.2,3.26,2831198,10.4,1.13,75,92.9
+VRDN,Healthcare,Biotechnology,6.2,37.91,2499268,139.3,1.47,73,187.6
+SIDU,Industrials,Aerospace & Defense,10.9,0.82,4198622,3.6,1.04,72,30.9
+KSS,Consumer Cyclical,Department Stores,5.4,26.7,4276988,242.3,2.12,68,138.1
+STOK,Healthcare,Biotechnology,7.8,35.41,1115568,47.0,1.19,68,60.6
+AOSL,Technology,Semiconductors,6.2,22.67,601494,19.1,1.4,66,33.3
