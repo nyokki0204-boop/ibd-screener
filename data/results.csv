@@ -1,16 +1,13 @@
 ﻿ticker,sector,industry,前日比%,株価,平均出来高,売買代金M$,RelVol,RS,52W安値比%
-OPTX,Technology,Electronic Components,15.7,7.12,609070,6.0,1.39,99,447.7
-BNAI,Technology,Software - Infrastructure,22.6,8.15,1338528,181.4,16.63,97,590.7
-ANF,Consumer Cyclical,Apparel Retail,5.3,176.96,1226098,385.2,1.78,95,154.0
-MBX,Healthcare,Biotechnology,5.0,58.42,590826,43.4,1.26,94,123.5
-GOLD,Financial Services,Capital Markets,5.1,38.85,673766,36.2,1.38,87,48.4
-HPQ,Technology,Computer Hardware,11.5,31.15,13671604,1218.1,2.86,84,84.2
-CNH,Industrials,Farm & Heavy Construction Machinery,8.0,11.88,15634244,293.5,1.58,79,31.5
-SMTC,Technology,Semiconductors,7.5,92.93,3605036,397.8,1.19,78,39.2
-CCCC,Healthcare,Biotechnology,5.2,3.26,2831198,10.4,1.13,75,92.9
-VRDN,Healthcare,Biotechnology,6.2,37.91,2499268,139.3,1.47,73,187.6
-SIDU,Industrials,Aerospace & Defense,10.9,0.82,4198622,3.6,1.04,72,30.9
-STOK,Healthcare,Biotechnology,7.8,35.41,1115568,47.0,1.19,69,60.6
-ASTL,Basic Materials,Steel,9.8,4.86,1086876,8.8,1.66,69,44.6
-KSS,Consumer Cyclical,Department Stores,5.4,26.7,4276988,242.3,2.12,67,138.1
-AOSL,Technology,Semiconductors,6.2,22.67,601494,19.1,1.4,66,33.3
+DLLL,その他,,13.2,9.09,2182704,49.3,2.48,98,319.4
+MULL,その他,,14.7,7.5,6752022,54.7,1.08,98,237.5
+MUU,その他,,14.7,10.82,31367332,434.4,1.28,98,253.3
+BNAI,Technology,Software - Infrastructure,15.1,9.38,1780610,37.1,2.22,97,694.9
+KNTK,Energy,Oil & Gas Midstream,9.3,59.76,1254780,137.1,1.83,95,91.6
+CMPS,Healthcare,Medical Care Facilities,7.3,9.57,3374142,36.5,1.13,93,96.1
+NTSK,その他,,7.8,28.5,6608548,214.0,1.14,91,271.8
+SIDU,Industrials,Aerospace & Defense,30.2,1.07,4236502,9.9,2.18,90,70.4
+GGB,Basic Materials,Steel,6.9,4.78,16713018,91.2,1.14,85,57.2
+HLF,Consumer Defensive,Packaged Foods,6.1,17.77,1516986,34.5,1.28,85,70.7
+CCCC,Healthcare,Biotechnology,8.6,3.54,2848624,12.4,1.23,80,109.5
+STIM,Healthcare,Medical Devices,16.1,1.73,1905302,4.3,1.32,69,116.2
