@@ -1,21 +1,8 @@
 ﻿ticker,sector,industry,前日比%,株価,平均出来高,売買代金M$,RelVol,RS,52W安値比%
-ETON,Healthcare,Drug Manufacturers - Specialty & Generic,6.9,72.16,615018,106.0,2.39,99,405.7
-BNAI,Technology,Software - Infrastructure,20.3,12.46,2215072,31.4,1.14,99,955.9
-VOR,Healthcare,Biotechnology,5.5,22.84,994580,48.0,2.11,98,188.7
-PUBM,Technology,Software - Application,7.2,21.51,749184,20.3,1.26,97,249.8
-SPWR,Technology,Solar,55.2,3.6,2575162,25.7,2.77,97,4290.2
-S,Technology,Software - Infrastructure,20.0,31.89,11139446,1337.4,3.76,96,170.0
-FTNT,Technology,Software - Infrastructure,8.3,178.25,5067942,1742.1,1.93,96,142.4
-AGEN,Healthcare,Biotechnology,5.3,7.59,872532,8.6,1.29,95,180.1
-TLS,Technology,Software - Infrastructure,5.3,10.0,1043584,10.8,1.04,94,164.2
-ATRC,Healthcare,Medical Instruments & Supplies,23.9,66.02,816544,153.9,2.85,92,160.3
-CALY,Consumer Cyclical,Leisure,5.4,18.22,1890394,72.2,2.1,90,66.1
-AMC,Communication Services,Entertainment,7.5,3.29,23532102,87.4,1.13,87,253.8
-AVAH,Healthcare,Medical Care Facilities,5.1,12.87,2360248,37.7,1.24,84,117.0
-DOCU,Technology,Software - Application,15.1,88.28,2539712,893.0,3.98,82,119.8
-AKAM,Technology,Software - Infrastructure,7.3,108.82,6662510,987.0,1.36,80,40.6
-PD,Technology,Software - Application,5.8,15.54,1538936,49.0,2.05,78,172.6
-TYRA,Healthcare,Biotechnology,7.2,26.91,642732,43.5,2.52,77,47.5
-ZIP,Communication Services,Internet Content & Information,5.2,6.7,929622,6.8,1.09,77,306.1
-HRB,Consumer Cyclical,Personal Services,5.1,49.08,1826534,126.8,1.41,74,82.1
-HIHO,Industrials,Metal Fabrication,23.5,0.84,3511002,10.0,3.4,66,132.5
+CRCT,Technology,Computer Hardware,6.0,9.88,1103376,12.0,1.1,96,170.6
+SM,Energy,Oil & Gas E&P,7.2,31.74,3018400,241.9,2.52,92,85.8
+PD,Technology,Software - Application,8.6,16.88,1563336,43.6,1.65,83,196.1
+ZLAB,Healthcare,Biotechnology,5.6,24.97,965026,40.6,1.68,81,56.5
+MOD,Consumer Cyclical,Auto Parts,32.6,189.06,2114140,1804.8,4.52,76,115.2
+DXCM,Healthcare,Medical Devices,5.1,76.23,4433904,624.1,1.85,71,34.4
+MMSI,Healthcare,Medical Instruments & Supplies,10.0,91.09,633828,170.7,2.96,64,52.5
