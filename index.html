@@ -22,7 +22,7 @@
       <div id="quality" class="quality" role="status">データを読み込み中…</div>
       <div class="date-line"><span>米国市場の取引日</span><strong id="marketDate">—</strong><button id="refreshButton" type="button">更新を確認</button></div>
 
-      <section class="summary" aria-label="今日の概要">
+      <section class="summary" aria-label="表示中の取引日の概要">
         <div class="summary-card"><span>条件通過</span><strong id="totalCount">—</strong><small>銘柄</small></div>
         <div class="summary-card"><span>初登場</span><strong id="newCount">—</strong><small>記録内</small></div>
         <div class="summary-card"><span>最多セクター</span><strong id="topSector">—</strong><small id="topSectorCount">通過銘柄数</small></div>
@@ -56,6 +56,6 @@
   </div>
 
   <dialog id="settingsDialog"><form method="dialog"><div class="dialog-head"><h2>設定</h2><button aria-label="閉じる" value="cancel">×</button></div><label for="chartUrl">マイチャートの公開URL</label><input id="chartUrl" type="url" placeholder="https://…/mychart.html" inputmode="url"><p>保存すると銘柄カードから直接開けます。未設定ならTradingViewを開きます。URLはこの端末のみに保存されます。</p><button class="primary-button" id="saveSettings" value="save">保存</button></form></dialog>
-  <script src="./web.js" defer></script>
+  <script src="./web.js?v=scan-freshness-1" defer></script>
 </body>
 </html>

@@ -2,9 +2,13 @@ name: scan
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/scan.yml']
   schedule:
-    # 米国市場の取引日翌日、日本時間 15:00
-    - cron: '0 6 * * 2-6'
+    # Avoid GitHub's top-of-hour congestion. The backup uses the same scan gate.
+    - cron: '7 6 * * 2-6'
+    - cron: '47 6 * * 2-6'
 
 concurrency:
   group: daily-scan
@@ -16,6 +20,7 @@ permissions:
 jobs:
   scan:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
 
@@ -35,11 +40,20 @@ jobs:
           python -m unittest discover -s tests
           node --test tests/web.test.cjs
 
+      - name: Check whether the latest U.S. session is already saved
+        id: fresh
+        run: python scan_freshness.py
+
       - name: Run screener
+        if: steps.fresh.outputs.needed == 'true'
         run: python screener.py
 
+      - name: Refresh market calendar
+        if: always() && steps.fresh.outputs.needed == 'true'
+        run: python scan_freshness.py calendar
+
       - name: Commit results
-        if: always()
+        if: always() && steps.fresh.outputs.needed == 'true'
         run: |
           git config --global user.email "actions@github.com"
           git config --global user.name "GitHub Actions"

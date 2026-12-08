@@ -90,23 +90,43 @@ function totalChart(rows) {
   return `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${escapeHtml(points[0].date)}から${escapeHtml(points.at(-1).date)}の通過銘柄数"><g>${grids}</g><polygon class="area" points="${area}"/><polyline class="line" points="${line}"/><circle cx="${last[0]}" cy="${last[1]}" r="4" fill="#42d9a4"/>${labels}</svg>`;
 }
 
-let state = {results:[], history:[], metrics:[], sectorHistory:[], date:'', status:{}};
+// Every listed U.S. trading day is normally available after both scan slots
+// and a completion window, at 07:20 UTC (16:20 JST) on the following day.
+function expectedPublishedSession(calendar, now = new Date()) {
+  if (!Array.isArray(calendar?.sessions) || !calendar.start || !calendar.end) return null;
+  const cutoff = new Date(now.getTime() - (24 * 60 + 7 * 60 + 20) * 60_000);
+  if (!Number.isFinite(cutoff.getTime())) return null;
+  const through = cutoff.toISOString().slice(0, 10);
+  if (through < calendar.start || through > calendar.end) return null;
+  return calendar.sessions.findLast(day => day <= through) || null;
+}
+
+function scanQuality(s, date, calendar, now) {
+  const expected = expectedPublishedSession(calendar, now);
+  const saved = date || '不明';
+  const missing = expected && date && date < expected;
+  const coverage = `判定 ${n(s.evaluated).toLocaleString()}/${n(s.universe).toLocaleString()}銘柄（${(100*n(s.coverage)).toFixed(1)}%）。`;
+  if (s.ok === false) {
+    const pending = missing ? ` 米国${expected}分は未反映です。` : '';
+    return {level:'error', message:`直近のスキャンは未完了：${s.reason || '原因不明'}。${pending} 表示は前回の結果（米国${saved}）です。`};
+  }
+  if (missing) {
+    return {level:'warn', message:`米国${expected}分は未反映です。表示は前回の結果（米国${saved}）です。`};
+  }
+  if (!expected || s.ok !== true || !date || s.market_date !== date) {
+    return {level:'warn', message:'最新か確認できません。表示中の米国取引日を確認してください。'};
+  }
+  return {level:'', message:`保存済み（米国${date}）。${coverage}`};
+}
+
+let state = {results:[], history:[], metrics:[], sectorHistory:[], date:'', status:{}, calendar:null};
 function chartBase() { try { return localStorage.getItem('ibd-mychart-url') || ''; } catch { return ''; } }
 
 function renderQuality() {
-  const s = state.status, node = $('quality');
-  node.className = 'quality';
-  if (s.ok === false) {
-    node.classList.add('error');
-    node.textContent = `最新のスキャンは未完了：${s.reason || '原因不明'}。表示中は前回の正常な結果（${state.date}）です。`;
-  } else if (s.ok === true) {
-    const run = s.checked_at_utc ? new Date(s.checked_at_utc) : null;
-    const lag = run && state.date ? Math.floor((Date.UTC(run.getUTCFullYear(),run.getUTCMonth(),run.getUTCDate()) - Date.parse(state.date+'T00:00:00Z'))/86400000) : 0;
-    if (lag >= 2) node.classList.add('warn');
-    node.textContent = `${lag >= 2 ? '注意：保存済みデータが遅れている可能性があります。' : '正常に取得した保存データです。'} 判定 ${n(s.evaluated).toLocaleString()}/${n(s.universe).toLocaleString()}銘柄（${(100*n(s.coverage)).toFixed(1)}%）。`;
-  } else {
-    node.classList.add('warn'); node.textContent = 'スキャン状態が不明です。表示中の取引日を確認してください。';
-  }
+  const node = $('quality');
+  const {level, message} = scanQuality(state.status, state.date, state.calendar);
+  node.className = level ? `quality ${level}` : 'quality';
+  node.textContent = message;
 }
 
 function renderSectors() {
@@ -155,15 +175,16 @@ async function loadData() {
     catch (e) { if (optional) return ''; throw e; }
   };
   try {
-    const [date, resultText, historyText, metricText, sectorText, statusText] = await Promise.all([
+    const [date, resultText, historyText, metricText, sectorText, statusText, calendarText] = await Promise.all([
       file('last_updated.txt'), file('results.csv'), file('ticker_history.csv',true),
-      file('sector_metrics.csv',true), file('sector_history.csv',true), file('scan_status.json',true)]);
+      file('sector_metrics.csv',true), file('sector_history.csv',true), file('scan_status.json',true), file('market_sessions.json',true)]);
     state.date = date.trim();
     const results = parseCSV(resultText);
     state.history = parseCSV(historyText);
     state.metrics = parseCSV(metricText);
     state.sectorHistory = parseCSV(sectorText);
     try { state.status = statusText ? JSON.parse(statusText) : {}; } catch { state.status = {}; }
+    try { state.calendar = JSON.parse(calendarText); } catch { state.calendar = null; }
     state.results = appearanceInfo(results, state.history, state.date);
     $('marketDate').textContent = state.date || '不明';
     $('totalCount').textContent = results.length;
@@ -204,4 +225,4 @@ if (typeof document !== 'undefined') {
     loadData();
   });
 }
-if (typeof module !== 'undefined') module.exports = {parseCSV, appearanceInfo, sectorComparison, safeChartUrl, totalChart};
+if (typeof module !== 'undefined') module.exports = {parseCSV, appearanceInfo, sectorComparison, safeChartUrl, totalChart, expectedPublishedSession, scanQuality};
