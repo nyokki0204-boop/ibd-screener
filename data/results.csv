@@ -1,8 +1,40 @@
 ﻿ticker,sector,industry,前日比%,株価,平均出来高,売買代金M$,RelVol,RS,52W安値比%
-CRCT,Technology,Computer Hardware,6.0,9.88,1103376,12.0,1.1,96,170.6
-SM,Energy,Oil & Gas E&P,7.2,31.74,3018400,241.9,2.52,92,85.8
-PD,Technology,Software - Application,8.6,16.88,1563336,43.6,1.65,83,196.1
-ZLAB,Healthcare,Biotechnology,5.6,24.97,965026,40.6,1.68,81,56.5
-MOD,Consumer Cyclical,Auto Parts,32.6,189.06,2114140,1804.8,4.52,76,115.2
-DXCM,Healthcare,Medical Devices,5.1,76.23,4433904,624.1,1.85,71,34.4
-MMSI,Healthcare,Medical Instruments & Supplies,10.0,91.09,633828,170.7,2.96,64,52.5
+BB,Technology,Software - Infrastructure,8.6,11.12,14112952,196.1,1.25,98,256.4
+OKTA,Technology,Software - Infrastructure,7.1,223.47,4244178,1048.1,1.11,98,256.6
+DLLL,その他,,5.1,10.4,2306002,24.5,1.02,98,379.8
+SPWR,Technology,Solar,47.5,5.28,2678682,23.6,1.67,98,6339.0
+MITK,Technology,Software - Application,7.6,19.77,589098,13.3,1.14,97,118.0
+ATEN,Technology,Software - Infrastructure,9.7,40.22,1288128,127.2,2.45,97,141.7
+PRCH,Financial Services,Insurance - Property & Casualty,5.1,22.81,1725514,42.0,1.07,97,258.6
+LPG,Energy,Oil & Gas Midstream,5.8,51.29,549608,31.6,1.12,97,137.7
+RSKD,Technology,Software - Application,5.3,10.96,2295256,30.1,1.2,97,196.2
+FTNT,Technology,Software - Infrastructure,9.6,184.56,5296624,1962.2,2.01,97,150.9
+CMBT,Energy,Oil & Gas Midstream,6.4,20.11,1084522,34.0,1.56,96,134.4
+FSLY,Technology,Software - Application,9.3,20.67,5616556,123.8,1.07,95,162.6
+BUG,その他,,5.3,58.45,3157564,593.4,3.22,94,152.5
+QLYS,Technology,Software - Infrastructure,8.2,251.35,816652,258.7,1.26,93,237.3
+EXTR,Technology,Communication Equipment,9.4,30.59,1611004,117.0,2.37,93,126.9
+FROG,Technology,Software - Application,7.6,119.79,2087642,273.2,1.09,93,251.8
+SENS,Healthcare,Medical Devices,27.2,12.08,856214,29.1,2.81,93,152.2
+NTSK,その他,,6.4,37.21,7484328,514.3,1.85,92,385.5
+UNFI,Consumer Defensive,Food Distribution,13.9,55.39,554004,76.4,2.49,92,79.2
+QNST,Communication Services,Advertising Agencies,9.1,22.1,834626,47.4,2.57,89,114.8
+CSCO,Technology,Communication Equipment,5.8,117.01,19904262,3979.1,1.71,89,62.8
+GTLB,Technology,Software - Infrastructure,7.3,57.64,3792216,225.3,1.03,88,207.7
+LUNG,Healthcare,Medical Devices,24.4,3.42,781002,7.3,2.75,88,202.7
+MOD,Consumer Cyclical,Auto Parts,8.2,204.57,2278652,1197.8,2.57,83,132.9
+SNOW,Technology,Software - Application,5.6,298.28,5050500,1728.0,1.15,83,152.1
+AKAM,Technology,Software - Infrastructure,6.0,113.62,6168796,1186.0,1.69,82,46.9
+SAIL,Technology,Software - Infrastructure,11.1,26.19,4961124,675.3,5.2,82,154.3
+RBRK,Technology,Software - Infrastructure,8.4,119.79,3480524,545.2,1.31,82,183.5
+WNC,Industrials,Farm & Heavy Construction Machinery,5.5,12.04,875230,11.9,1.13,82,83.8
+FIVN,Technology,Software - Infrastructure,5.8,27.59,1867048,73.6,1.43,80,107.6
+DDOG,Technology,Software - Application,8.2,188.88,4176726,1325.3,1.68,77,92.7
+OC,Industrials,Building Products & Equipment,9.5,131.22,1129154,499.2,3.37,75,34.4
+NIQ,その他,,6.0,18.45,1318148,27.1,1.11,75,132.7
+RPD,Technology,Software - Infrastructure,10.7,19.35,1736094,49.4,1.47,74,289.3
+UIS,Technology,Information Technology Services,7.2,3.28,1035264,5.0,1.48,72,66.5
+CMCSA,Communication Services,Telecom Services,8.5,27.31,29848090,1477.0,1.81,70,33.3
+ESTC,Technology,Software - Application,6.6,84.84,2050872,422.2,2.43,69,101.8
+ZM,Technology,Software - Application,7.6,95.7,3252776,433.1,1.39,64,35.7
+AAON,Industrials,Building Products & Equipment,6.1,86.49,1283886,147.7,1.33,61,63.0
