@@ -1,0 +1,8 @@
+name = "kiri-scan-backup"
+main = "kiri-backup.mjs"
+compatibility_date = "2026-12-10"
+workers_dev = false
+preview_urls = false
+
+[triggers]
+crons = ["42 7 * * 2-6"]

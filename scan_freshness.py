@@ -30,15 +30,22 @@ def write_calendar(now):
         json.dumps(payload, separators=(',', ':')) + '\n', encoding='utf-8')
 
 
+def scan_needed(expected, event, mode='', data=DATA):
+    force = event == 'workflow_dispatch' and mode in ('', 'force')
+    return force or not is_saved(expected, data)
+
+
 if __name__ == '__main__':
     now = dt.datetime.now(dt.timezone.utc)
     if sys.argv[1:] == ['calendar']:
         write_calendar(now)
     else:
         expected = expected_session_date(now)
-        # A manual dispatch can always re-scan. Scheduled and code-change runs
-        # only fetch market data when the latest confirmed session is missing.
-        needed = os.getenv('GITHUB_EVENT_NAME') == 'workflow_dispatch' or not is_saved(expected)
-        print(f'US market session: {expected}; scan needed: {needed}')
+        event = os.getenv('GITHUB_EVENT_NAME', '')
+        mode = os.getenv('SCAN_MODE', '')
+        cron = os.getenv('SCAN_CRON', '')
+        needed = scan_needed(expected, event, mode)
+        print(f'Started UTC: {now.isoformat()}; event: {event}; cron: {cron or "-"}; '
+              f'mode: {mode or "automatic"}; US market session: {expected}; scan needed: {needed}')
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
             print('needed=' + str(needed).lower(), file=out)
