@@ -1,5 +1,32 @@
 ﻿ticker,sector,industry,前日比%,株価,平均出来高,売買代金M$,RelVol,RS,52W安値比%
-VRA,Consumer Cyclical,Footwear & Accessories,15.5,6.11,513250,12.9,4.1,99,339.6
-AMC,Communication Services,Entertainment,5.9,3.78,22214750,132.8,1.58,95,306.5
-GTN,Communication Services,Broadcasting,5.3,7.33,1323798,14.7,1.51,89,109.9
-VKTX,Healthcare,Biotechnology,15.6,40.39,4542160,703.4,3.83,69,69.6
+MULL,その他,,13.1,9.84,7816170,132.9,1.73,99,342.8
+MUU,その他,,13.3,13.68,35898386,939.3,1.91,99,363.6
+IPSC,Healthcare,Biotechnology,6.9,1.79,930886,4.2,2.51,98,232.7
+DNTH,Healthcare,Biotechnology,6.6,100.71,1080300,299.0,2.75,97,181.0
+SEZL,Financial Services,Credit Services,9.9,151.5,568508,113.3,1.32,97,175.5
+LIFE,その他,,7.9,38.32,1565638,301.1,5.02,97,305.5
+FNKO,Consumer Cyclical,Leisure,9.9,6.57,1034506,12.6,1.85,96,126.6
+LSCC,Technology,Semiconductors,9.0,149.03,2968228,906.5,2.05,96,109.1
+DCTH,Healthcare,Medical Devices,5.9,20.7,568348,27.6,2.34,96,144.0
+OBIO,Healthcare,Biotechnology,12.9,8.5,540608,9.2,2.01,95,145.7
+PLX,Healthcare,Biotechnology,6.6,3.37,1045796,8.7,2.46,95,95.9
+ALKS,Healthcare,Drug Manufacturers - Specialty & Generic,5.6,53.44,1789568,198.3,2.07,95,97.9
+ATRO,Industrials,Aerospace & Defense,5.1,70.1,553438,91.5,2.36,93,75.6
+ULCC,Industrials,Airlines,13.9,9.17,3749112,74.6,2.17,92,203.6
+MGNX,Healthcare,Biotechnology,5.6,2.06,862258,3.2,1.79,90,56.1
+POWW,Industrials,Aerospace & Defense,5.6,2.83,753970,4.8,2.26,89,76.9
+ARTV,Healthcare,Biotechnology,17.6,4.62,985316,49.2,10.81,88,50.0
+ZIP,Communication Services,Internet Content & Information,5.1,6.81,986344,8.1,1.21,85,312.7
+UCTT,Technology,Semiconductor Equipment & Materials,5.7,34.8,1403020,69.5,1.42,85,46.1
+SWIM,Industrials,Building Products & Equipment,5.5,9.37,1039458,26.6,2.73,85,101.9
+GRND,Technology,Software - Application,5.3,17.13,1984988,42.3,1.24,84,76.0
+NUAI,Technology,Software - Infrastructure,6.0,4.23,12014648,87.6,1.72,82,169.4
+DAL,Industrials,Airlines,6.8,85.58,6191404,829.5,1.57,81,56.0
+SITM,Technology,Semiconductors,8.7,147.71,2004508,386.0,1.3,80,45.2
+SABR,Technology,Software - Infrastructure,7.6,1.85,7203454,20.6,1.54,80,128.4
+SAIL,Technology,Software - Infrastructure,5.3,24.61,5853406,263.9,1.83,76,138.9
+ALGT,Industrials,Airlines,10.6,95.34,514490,63.2,1.29,71,46.4
+VLRS,Industrials,Airlines,11.0,8.58,762310,19.8,3.03,70,57.1
+CARS,Communication Services,Internet Content & Information,5.8,13.59,859496,18.6,1.59,65,83.6
+ENOV,Healthcare,Medical Devices,8.4,28.02,1412684,40.8,1.03,65,67.8
+UAL,Industrials,Airlines,10.8,113.19,4959552,1010.2,1.8,65,33.7
