@@ -1,13 +1,12 @@
 {
-  "checked_at_utc": "2026-12-16T03:01:06.963803+00:00",
+  "checked_at_utc": "2026-12-16T13:27:01.733613+00:00",
   "ok": false,
-  "reason": "価格データが最新の取引日より遅れています",
+  "reason": "データ取得率が基準未満です",
   "market_date": "2026-12-14",
-  "expected_date": "2026-12-15",
   "universe": 5029,
-  "fetched": 4751,
-  "stale": 53,
-  "coverage": 0.9447,
+  "fetched": 3351,
+  "stale": 1453,
+  "coverage": 0.6663,
   "errors": {
     "履歴不足": 225
   }
