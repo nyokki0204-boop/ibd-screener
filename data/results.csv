@@ -1,14 +1,13 @@
 ﻿ticker,sector,industry,前日比%,株価,平均出来高,売買代金M$,RelVol,RS,52W安値比%
-ORKA,Healthcare,Biotechnology,16.3,109.37,1041356,651.5,5.72,99,333.5
-RCEL,Healthcare,Medical Devices,7.0,18.26,565536,13.9,1.35,99,467.1
-IRD,Healthcare,Biotechnology,13.2,5.74,1401136,33.5,4.16,98,205.3
-FNKO,Consumer Cyclical,Leisure,8.1,7.1,1036570,10.5,1.42,97,144.8
-ANRO,Healthcare,Biotechnology,5.3,31.21,666574,26.1,1.25,95,124.3
-TROO,Financial Services,Credit Services,26.4,2.54,640958,3.4,2.09,90,149.0
-INCY,Healthcare,Biotechnology,5.9,123.46,1695952,274.0,1.31,82,38.3
-DDOG,Technology,Software - Application,6.4,176.0,4626944,1076.8,1.32,81,79.6
-RPD,Technology,Software - Infrastructure,8.3,18.62,1793500,58.0,1.74,78,274.6
-LINC,Consumer Defensive,Education & Training Services,5.8,25.91,716138,22.8,1.23,74,51.4
-PRM,Basic Materials,Specialty Chemicals,11.5,31.5,1186260,334.8,8.96,73,54.6
-KODK,Industrials,Specialty Business Services,11.4,9.17,877748,71.8,8.92,69,43.1
-LAES,Technology,Semiconductors,17.8,3.97,19523016,253.7,3.27,60,350.6
+MANE,その他,,14.3,147.17,685962,196.8,1.95,99,359.9
+AMLX,Healthcare,Drug Manufacturers - Specialty & Generic,5.8,33.49,1385982,50.8,1.1,98,209.2
+RLAY,Healthcare,Biotechnology,16.5,22.81,2819578,302.3,4.7,98,225.4
+IRD,Healthcare,Biotechnology,8.2,6.21,1482000,29.5,3.21,98,230.3
+XERS,Healthcare,Drug Manufacturers - Specialty & Generic,5.5,20.24,2928650,85.1,1.44,98,285.5
+LIFE,その他,,7.5,41.35,1670470,88.4,1.28,97,337.6
+TLS,Technology,Software - Infrastructure,5.8,10.44,1157198,12.3,1.02,96,175.8
+MITK,Technology,Software - Application,10.0,17.98,653772,26.8,2.28,94,89.1
+POWW,Industrials,Aerospace & Defense,6.5,2.95,803954,14.6,6.15,89,84.4
+TROO,Financial Services,Credit Services,6.7,2.71,672236,4.1,2.26,88,165.7
+RBRK,Technology,Software - Infrastructure,7.3,106.78,3584146,435.8,1.14,87,152.7
+DDOG,Technology,Software - Application,6.3,187.03,4707720,1305.4,1.48,86,90.8
