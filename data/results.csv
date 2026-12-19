@@ -1,97 +1,70 @@
 ﻿ticker,sector,industry,前日比%,株価,平均出来高,売買代金M$,RelVol,RS,52W安値比%
-MUU,その他,,15.2,17.53,37603672,1303.1,1.98,99,384.6
-MRNA,Healthcare,Biotechnology,9.6,242.05,12964412,9158.2,2.92,99,732.9
-MULL,その他,,15.1,12.6,8394374,206.6,1.95,99,363.3
-ABSI,Healthcare,Biotechnology,12.8,8.88,6445162,147.9,2.58,98,296.4
-QMCO,Technology,Computer Hardware,17.4,18.71,1672738,47.2,1.51,98,346.5
-AMDL,その他,,23.1,41.25,3916064,164.7,1.02,98,281.9
-TWST,Healthcare,Diagnostics & Research,5.5,122.3,2478654,341.8,1.13,98,294.5
-ALEC,Healthcare,Biotechnology,16.1,3.54,2550488,12.1,1.34,97,163.4
-LSCC,Technology,Semiconductors,6.4,181.36,3338386,1106.8,1.83,97,149.8
-MRVI,Healthcare,Biotechnology,7.5,8.07,2238798,23.6,1.31,97,188.2
-PBF,Energy,Oil & Gas Refining & Marketing,6.9,58.51,2427386,168.0,1.18,97,133.7
-ASX,Technology,Semiconductors,8.7,33.84,10673558,389.5,1.08,97,130.9
-VSTS,Industrials,Rental & Leasing Services,6.8,17.05,1498550,38.0,1.49,97,182.8
-AGEN,Healthcare,Biotechnology,12.7,7.56,732320,7.4,1.34,96,179.0
-OVID,Healthcare,Biotechnology,10.5,2.83,2173338,6.8,1.1,96,124.6
-MRVL,Technology,Semiconductors,11.0,176.69,28033402,5794.5,1.17,96,150.2
-OBIO,Healthcare,Biotechnology,5.5,9.01,576270,6.0,1.16,96,160.4
-VIAV,Technology,Communication Equipment,11.0,36.94,5611684,258.8,1.25,96,117.6
-EXTR,Technology,Communication Equipment,8.7,32.58,1630422,81.2,1.53,95,141.7
-MGNI,Communication Services,Advertising Agencies,5.6,32.97,2588044,173.4,2.03,95,204.7
-PLX,Healthcare,Biotechnology,7.9,3.67,1101056,8.9,2.2,95,113.4
-ENTG,Technology,Semiconductor Equipment & Materials,6.8,161.46,3307700,572.1,1.07,95,94.1
-UPBD,Technology,Software - Application,7.5,33.72,1422840,59.8,1.25,95,128.5
-BFLY,Healthcare,Medical Devices,7.8,6.33,4327730,31.8,1.16,94,124.5
-DK,Energy,Oil & Gas Refining & Marketing,5.8,53.96,1480652,81.8,1.02,94,113.1
-CMPS,Healthcare,Medical Care Facilities,16.6,11.21,3216016,61.9,1.72,94,129.7
-DOCN,Technology,Software - Infrastructure,7.3,83.75,3135322,286.4,1.09,94,89.5
-CRSR,Technology,Computer Hardware,5.6,11.29,1188466,14.1,1.05,94,152.0
-TROO,Financial Services,Credit Services,19.5,3.5,748008,12.0,4.59,94,243.1
-RXT,Technology,Software - Infrastructure,20.2,1.96,5319416,12.3,1.18,94,398.7
-STM,Technology,Semiconductors,6.0,46.48,10479996,531.8,1.09,94,82.5
-ANRO,Healthcare,Biotechnology,5.6,34.86,679024,32.2,1.36,94,150.6
-IRWD,Healthcare,Drug Manufacturers - Specialty & Generic,5.3,6.2,2840396,34.2,1.94,94,110.2
-ICHR,Technology,Semiconductor Equipment & Materials,11.3,32.85,1183318,92.1,2.37,94,93.8
-VSH,Technology,Semiconductors,8.5,26.45,3226176,101.0,1.18,94,86.1
-ANET,Technology,Computer Hardware,7.6,219.67,7836494,2056.9,1.19,93,90.3
-OSCR,Healthcare,Healthcare Plans,6.3,25.57,5133822,155.5,1.18,93,139.2
-UMC,Technology,Semiconductors,7.3,13.68,13195140,269.5,1.49,93,80.8
-NTAP,Technology,Software - Infrastructure,7.4,190.74,2072544,522.4,1.32,93,105.7
-PTGX,Healthcare,Biotechnology,6.0,152.92,688152,143.3,1.36,93,98.6
-WOLF,その他,,36.7,29.58,3535954,428.7,4.1,92,119.4
-VIRT,Financial Services,Capital Markets,6.2,53.78,1236590,82.6,1.24,92,73.6
-ARM,Technology,Semiconductors,12.8,192.6,5706148,2453.3,2.23,92,92.6
-MVLL,その他,,21.2,11.78,4772038,70.9,1.26,92,144.1
-CLOV,Healthcare,Healthcare Plans,7.9,4.21,4551032,19.5,1.02,91,166.5
-ALAB,Technology,Semiconductors,14.7,237.81,4941592,1393.8,1.19,91,142.9
-WBI,その他,,7.4,30.07,578784,35.9,2.06,90,62.5
-CCCC,Healthcare,Biotechnology,8.7,3.13,3165018,12.1,1.22,90,85.2
-SITM,Technology,Semiconductors,13.9,176.8,2042106,386.0,1.07,89,73.8
-ZIP,Communication Services,Internet Content & Information,5.1,7.07,1028990,13.0,1.79,89,328.5
-DDOG,Technology,Software - Application,8.0,201.23,4847572,1096.5,1.12,88,105.3
-EWT,その他,,6.6,80.3,9126266,802.9,1.1,88,45.7
-ARCT,Healthcare,Biotechnology,17.9,9.24,618992,8.3,1.45,88,68.0
-CHPT,Consumer Cyclical,Specialty Retail,25.1,10.38,1135384,18.5,1.57,87,133.8
-KMX,Consumer Cyclical,Auto & Truck Dealerships,13.9,56.29,2468638,424.5,3.06,87,60.1
-CIEN,Technology,Communication Equipment,6.6,297.93,3318402,1235.2,1.25,87,42.6
-IMMR,Technology,Software - Application,6.7,8.59,587352,27.5,5.45,86,69.2
-NTCT,Technology,Software - Infrastructure,6.1,38.68,550258,41.8,1.96,86,47.9
-FLEX,Technology,Electronic Components,7.0,87.2,5806860,614.2,1.21,86,58.1
-GPRE,Basic Materials,Chemicals,8.3,13.38,1468548,29.2,1.49,85,42.6
-TER,Technology,Semiconductor Equipment & Materials,7.4,255.2,3744424,966.1,1.01,84,35.1
-ESI,Basic Materials,Specialty Chemicals,6.6,32.67,3708284,153.1,1.26,83,32.5
-ALGM,Technology,Semiconductors,13.3,34.59,2883670,119.9,1.2,83,38.2
-DMRA,Healthcare,Biotechnology,6.3,33.96,557168,93.8,4.96,83,105.8
-ON,Technology,Semiconductors,9.5,70.8,10343486,839.9,1.15,83,32.3
-XENE,Healthcare,Biotechnology,6.3,56.17,1521536,221.5,2.59,83,68.3
-WWW,Consumer Cyclical,Footwear & Accessories,5.5,23.66,1162304,51.4,1.87,82,70.9
-PYXS,Healthcare,Biotechnology,9.9,2.23,1235282,4.1,1.5,82,116.5
-POWI,Technology,Semiconductors,6.5,45.99,775740,40.2,1.13,82,32.7
-STIM,Healthcare,Medical Devices,14.4,1.83,2190220,6.2,1.55,82,128.8
-TSEM,Technology,Semiconductors,9.9,150.73,2899990,447.3,1.02,82,39.0
-AAOI,Technology,Communication Equipment,12.0,37.24,12728882,508.4,1.07,81,34.1
-BHVN,Healthcare,Biotechnology,5.6,14.11,2716516,43.4,1.13,81,75.7
-NXPI,Technology,Semiconductors,8.0,272.76,5095348,1416.6,1.02,80,49.5
-SAIL,Technology,Software - Infrastructure,7.6,25.68,5843660,209.0,1.39,79,149.3
-FDMT,Healthcare,Biotechnology,7.4,10.74,1064294,13.4,1.17,79,54.3
-AURA,Healthcare,Biotechnology,5.0,7.08,801084,6.8,1.2,79,49.7
-KODK,Industrials,Specialty Business Services,11.0,9.85,1129796,35.9,3.23,79,53.7
-TRON,Consumer Cyclical,Leisure,14.9,1.85,970414,2.8,1.57,78,76.2
-APH,Technology,Electronic Components,5.1,77.4,14685814,1634.3,1.44,77,31.6
-AVR,Healthcare,Medical Instruments & Supplies,5.4,6.59,1298528,10.2,1.2,77,51.5
-MEI,Technology,Electronic Components,37.7,7.81,1099202,36.2,4.21,76,94.8
-SOXL,その他,,25.4,45.1,223180904,13591.0,1.35,75,83.3
-XLK,その他,,5.7,165.48,13242736,2522.7,1.15,75,30.9
-TYRA,Healthcare,Biotechnology,6.0,26.48,644770,25.1,1.47,74,45.1
-WNC,Industrials,Farm & Heavy Construction Machinery,11.6,10.39,826202,11.1,1.3,74,58.6
-COTY,Consumer Defensive,Household & Personal Products,6.5,3.61,6345072,24.8,1.08,70,98.4
-AEIS,Industrials,Electrical Equipment & Parts,6.1,232.56,642888,169.9,1.14,70,30.4
-BEAM,Healthcare,Biotechnology,6.3,28.62,2100274,64.4,1.07,68,40.0
-CECO,Industrials,Pollution & Treatment Controls,11.2,63.84,1089528,84.0,1.21,67,71.8
-JBIO,Healthcare,Biotechnology,5.2,17.82,900872,32.6,2.03,66,43.1
-KOPN,Technology,Electronic Components,12.7,2.49,3553980,10.1,1.14,64,37.6
-TEM,Healthcare,Health Information Services,12.7,65.79,5869286,521.5,1.35,64,61.4
-RMBS,Technology,Semiconductors,8.7,95.55,1669592,194.3,1.22,62,53.5
-SPXL,その他,,9.9,211.68,2523522,622.6,1.17,61,32.1
-TECL,その他,,16.7,94.9,1176328,279.4,2.5,60,53.4
+ETON,Healthcare,Drug Manufacturers - Specialty & Generic,5.2,74.02,618512,80.8,1.77,99,418.7
+TWST,Healthcare,Diagnostics & Research,6.6,130.38,2416596,554.5,1.76,99,320.6
+EVC,Communication Services,Advertising Agencies,5.7,10.3,1300278,21.6,1.61,98,275.1
+AXTI,Technology,Semiconductor Equipment & Materials,6.9,41.22,10237904,494.2,1.17,98,197.6
+LIFE,その他,,6.8,45.06,1723524,166.2,2.14,98,376.8
+NNBR,Industrials,Conglomerates,5.9,3.95,2467366,10.5,1.08,98,243.5
+BB,Technology,Software - Infrastructure,8.6,12.72,12929032,849.0,5.16,98,307.7
+NAT,Energy,Oil & Gas Midstream,6.3,6.8,5021094,37.1,1.09,97,138.7
+TENB,Technology,Software - Infrastructure,7.8,57.18,3571102,520.3,2.55,97,263.5
+ATEN,Technology,Software - Infrastructure,9.1,44.19,1410278,327.7,5.26,97,165.5
+S,Technology,Software - Infrastructure,6.1,34.01,12779286,677.9,1.56,97,188.0
+INSW,Energy,Oil & Gas Midstream,5.1,103.05,735288,243.2,3.21,97,168.7
+FTNT,Technology,Software - Infrastructure,5.8,189.82,5778622,3619.4,3.3,97,158.1
+OKTA,Technology,Software - Infrastructure,5.2,223.88,4301680,1260.8,1.31,97,257.3
+NAVN,その他,,7.4,34.04,3116780,200.3,1.89,97,320.0
+TLS,Technology,Software - Infrastructure,6.3,11.56,1212206,45.9,3.27,96,205.4
+FSLY,Technology,Software - Application,6.6,21.17,5763736,138.2,1.13,96,169.0
+NTSK,その他,,9.0,39.29,8656776,1031.0,3.03,96,412.6
+OSPN,Technology,Software - Infrastructure,8.4,26.9,711874,48.0,2.51,96,174.6
+CRWD,Technology,Software - Infrastructure,5.8,255.14,10905208,6490.1,2.33,96,197.8
+ASC,Industrials,Marine Shipping,5.9,19.03,713350,26.4,1.94,95,102.0
+P,Technology,Computer Hardware,5.2,133.66,3405370,748.4,1.64,95,135.4
+RXT,Technology,Software - Infrastructure,5.6,2.07,5372412,11.8,1.06,95,426.7
+BUG,その他,,5.5,59.77,3903786,489.5,2.1,95,158.2
+PTEN,Energy,Oil & Gas Drilling,7.1,10.56,7249564,119.9,1.57,94,90.1
+MITK,Technology,Software - Application,5.1,18.16,697418,28.8,2.28,93,91.0
+VG,Energy,Oil & Gas Midstream,5.3,11.22,14142742,246.9,1.56,93,86.9
+SWBI,Industrials,Aerospace & Defense,5.8,17.49,813780,31.1,2.18,93,84.1
+QLYS,Technology,Software - Infrastructure,6.5,240.47,840832,423.9,2.1,92,222.7
+NUE,Basic Materials,Steel,5.1,266.66,1445942,985.8,2.56,92,74.1
+GDYN,Technology,Information Technology Services,5.1,15.59,1641134,34.6,1.35,92,205.1
+RBRK,Technology,Software - Infrastructure,9.7,131.25,3614424,955.3,2.01,92,210.7
+HPK,Energy,Oil & Gas E&P,10.0,6.93,668034,5.2,1.12,91,80.0
+CHPT,Consumer Cyclical,Specialty Retail,14.3,11.86,1145290,31.9,2.35,91,167.1
+PRG,Industrials,Rental & Leasing Services,5.3,45.88,678534,46.7,1.5,90,82.9
+KMX,Consumer Cyclical,Auto & Truck Dealerships,7.0,60.25,2552698,391.5,2.55,90,71.3
+SXC,Basic Materials,Coking Coal,5.7,10.16,1005218,26.3,2.58,89,91.5
+IMMR,Technology,Software - Application,9.8,9.43,644362,15.0,2.47,89,85.8
+YOU,Technology,Software - Application,5.1,54.87,1615978,207.5,2.34,89,80.1
+TPC,Industrials,Engineering & Construction,5.6,99.5,540286,192.5,3.58,87,49.5
+FA,Industrials,Specialty Business Services,5.5,21.07,2026752,76.2,1.78,86,138.9
+SATL,Industrials,Aerospace & Defense,23.5,2.84,4715136,39.0,2.91,85,56.0
+GRND,Technology,Software - Application,7.2,18.46,1928908,62.0,1.74,84,89.7
+AKAM,Technology,Software - Infrastructure,6.0,119.17,6340042,1025.7,1.36,84,54.0
+AIP,Technology,Semiconductors,5.8,21.26,638556,16.9,1.24,84,57.2
+DRI,Consumer Cyclical,Restaurants,6.0,245.37,1004242,900.2,3.65,84,38.1
+RPD,Technology,Software - Infrastructure,7.4,20.34,1854358,203.2,5.39,83,309.3
+AAPU,その他,,5.6,37.46,534806,24.0,1.2,82,68.6
+FLOC,Energy,Oil & Gas Equipment & Services,6.1,22.75,618908,33.4,2.37,82,32.1
+SAIL,Technology,Software - Infrastructure,6.7,27.39,5872090,227.8,1.42,82,165.9
+CRGY,Energy,Oil & Gas E&P,6.5,9.84,8538342,193.3,2.3,81,33.3
+VIA,その他,,7.0,41.96,827750,62.1,1.79,80,224.0
+MEI,Technology,Electronic Components,5.1,8.21,1165682,27.8,2.9,79,104.7
+PTLO,Consumer Cyclical,Restaurants,7.9,5.61,2123668,15.2,1.27,78,70.5
+ZS,Technology,Software - Infrastructure,5.8,284.45,3084410,1070.8,1.22,78,148.2
+LASR,Technology,Semiconductors,5.4,45.82,910382,51.3,1.23,78,59.7
+CECO,Industrials,Pollution & Treatment Controls,8.9,69.54,1089328,146.9,1.94,76,87.2
+UMAC,Technology,Computer Hardware,7.9,11.57,2903864,33.9,1.01,75,45.7
+COCO,Consumer Defensive,Beverages - Non-Alcoholic,6.0,62.98,1308840,118.5,1.44,75,39.9
+KOPN,Technology,Electronic Components,12.0,2.79,3575676,20.3,2.04,74,54.1
+SUPN,Healthcare,Drug Manufacturers - Specialty & Generic,5.8,31.91,3143844,244.1,2.43,74,48.6
+SMWB,Technology,Software - Application,6.5,7.88,518010,5.7,1.39,71,255.0
+LINC,Consumer Defensive,Education & Training Services,6.2,26.95,721324,22.6,1.16,71,57.5
+U,Technology,Software - Application,5.4,49.94,10992826,642.1,1.17,65,197.6
+TDC,Technology,Software - Infrastructure,6.2,33.07,1912420,162.0,2.56,65,38.6
+MX,Technology,Semiconductors,13.4,2.88,707768,3.1,1.5,63,50.0
+SPIR,Industrials,Specialty Business Services,15.9,8.31,553002,10.8,2.35,63,31.3
+MXCT,Healthcare,Medical Devices,7.5,1.58,1626486,4.3,1.68,62,145.7
+HRMY,Healthcare,Biotechnology,7.4,39.84,970424,66.5,1.72,62,53.8
