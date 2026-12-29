@@ -1,17 +1,17 @@
 {
-  "checked_at_utc": "2026-12-25T13:46:27.572200+00:00",
+  "checked_at_utc": "2026-12-29T15:15:45.569899+00:00",
   "ok": true,
-  "market_date": "2026-12-24",
+  "market_date": "2026-12-28",
   "universe": 5029,
-  "expected_date": "2026-12-24",
-  "fetched": 4783,
-  "evaluated": 4783,
-  "stale": 5,
-  "coverage": 0.9511,
+  "expected_date": "2026-12-28",
+  "fetched": 4778,
+  "evaluated": 4778,
+  "stale": 6,
+  "coverage": 0.9501,
   "matched": 4,
   "unchanged": false,
   "errors": {
-    "履歴不足": 241
+    "履歴不足": 245
   },
   "rs_method": "約1年騰落率の取得可能銘柄内順位"
 }
