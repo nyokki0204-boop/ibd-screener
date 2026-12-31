@@ -1,13 +1,15 @@
 ﻿ticker,sector,industry,前日比%,株価,平均出来高,売買代金M$,RelVol,RS,52W安値比%
-INSW,Energy,Oil & Gas Midstream,6.1,118.14,737374,99.5,1.14,98,208.0
-QMCO,Technology,Computer Hardware,9.2,22.1,1634492,45.6,1.26,98,427.4
-ZIP,Communication Services,Internet Content & Information,6.0,7.81,1078184,9.3,1.1,95,373.3
-GTN,Communication Services,Broadcasting,5.6,8.43,1596018,15.0,1.12,94,144.1
-DSX,Industrials,Marine Shipping,6.2,2.9,806944,4.5,1.91,93,82.9
-RPD,Technology,Software - Infrastructure,5.7,22.76,2081300,50.8,1.07,88,357.9
-RFL,Real Estate,Real Estate Services,35.0,1.58,543224,4.2,4.85,84,214.7
-ARCT,Healthcare,Biotechnology,6.2,8.1,630270,6.7,1.31,83,47.3
-CYPH,Financial Services,Asset Management,16.9,16.05,1535613,47.5,1.93,78,226.9
-BCO,Industrials,Security & Protection Services,5.0,133.67,500794,75.9,1.13,71,47.5
-GCTS,Technology,Semiconductors,6.6,1.3,1587756,3.4,1.67,69,36.1
-UTI,Consumer Defensive,Education & Training Services,6.6,28.79,1472016,66.1,1.56,64,68.0
+BB,Technology,Software - Infrastructure,11.7,14.46,14676666,643.5,3.03,99,363.5
+S,Technology,Software - Infrastructure,7.7,39.41,11824512,1303.8,2.8,98,233.7
+OSPN,Technology,Software - Infrastructure,7.4,29.04,752128,36.1,1.65,97,196.5
+NTSK,その他,,8.2,44.88,8968114,601.9,1.5,97,485.5
+FSLY,Technology,Software - Application,6.7,21.67,5091864,112.8,1.02,96,175.3
+RDWR,Technology,Software - Infrastructure,5.7,52.54,556672,30.9,1.06,96,138.6
+RBRK,Technology,Software - Infrastructure,10.2,164.62,3727172,1208.7,1.97,96,289.6
+CYPH,Financial Services,Asset Management,24.3,19.95,1571938,79.0,2.52,93,306.3
+CVLT,Technology,Software - Application,5.3,198.36,702262,212.6,1.53,91,176.5
+AVPT,Technology,Software - Infrastructure,13.5,22.04,2968798,167.0,2.55,91,149.5
+RPD,Technology,Software - Infrastructure,5.0,23.9,2095622,72.4,1.44,90,380.9
+GCTS,Technology,Semiconductors,19.2,1.55,1590794,4.5,1.82,82,62.3
+ALXO,Healthcare,Biotechnology,9.2,1.19,1132326,2.3,1.7,61,38.1
+ARQQ,Technology,Software - Infrastructure,17.9,22.73,964912,43.1,1.96,60,155.1
