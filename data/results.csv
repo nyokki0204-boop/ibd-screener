@@ -1,15 +1,4 @@
 ﻿ticker,sector,industry,前日比%,株価,平均出来高,売買代金M$,RelVol,RS,52W安値比%
-BB,Technology,Software - Infrastructure,11.7,14.46,14676666,643.5,3.03,99,363.5
-S,Technology,Software - Infrastructure,7.7,39.41,11824512,1303.8,2.8,98,233.7
-OSPN,Technology,Software - Infrastructure,7.4,29.04,752128,36.1,1.65,97,196.5
-NTSK,その他,,8.2,44.88,8968114,601.9,1.5,97,485.5
-FSLY,Technology,Software - Application,6.7,21.67,5091864,112.8,1.02,96,175.3
-RDWR,Technology,Software - Infrastructure,5.7,52.54,556672,30.9,1.06,96,138.6
-RBRK,Technology,Software - Infrastructure,10.2,164.62,3727172,1208.7,1.97,96,289.6
-CYPH,Financial Services,Asset Management,24.3,19.95,1571938,79.0,2.52,93,306.3
-CVLT,Technology,Software - Application,5.3,198.36,702262,212.6,1.53,91,176.5
-AVPT,Technology,Software - Infrastructure,13.5,22.04,2968798,167.0,2.55,91,149.5
-RPD,Technology,Software - Infrastructure,5.0,23.9,2095622,72.4,1.44,90,380.9
-GCTS,Technology,Semiconductors,19.2,1.55,1590794,4.5,1.82,82,62.3
-ALXO,Healthcare,Biotechnology,9.2,1.19,1132326,2.3,1.7,61,38.1
-ARQQ,Technology,Software - Infrastructure,17.9,22.73,964912,43.1,1.96,60,155.1
+EDHL,Communication Services,Advertising Agencies,6.1,8.68,1032336,26.1,2.92,87,334.0
+BFLY,Healthcare,Medical Devices,5.8,5.11,4480790,26.6,1.16,86,81.2
+TMV,その他,,5.1,48.43,1224652,97.8,1.65,84,50.4
